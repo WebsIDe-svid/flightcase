@@ -12,7 +12,7 @@
 #committee h2 {
     font-weight: 500;
     padding-bottom: .5em;
-    color: var(--red);
+    color: var(--blue);
 
     @media(orientation: portrait) {
         font-size: 40px;
@@ -68,7 +68,7 @@
 }
 
 #committee #members .member .role {
-    color: var(--blue);
+    color: var(--orange);
     padding-bottom: 1em;
     letter-spacing: 1px;
 }
@@ -89,7 +89,7 @@
 #professors h2 {
     font-weight: 500;
     padding-bottom: .5em;
-    color: var(--red);
+    color: var(--blue);
 
     @media(orientation: portrait) {
         font-size: 40px;
@@ -97,7 +97,7 @@
 }
 
 #professors .role {
-    color: var(--blue);
+    color: var(--orange);
     padding-bottom: 1em;
     letter-spacing: 1px;
 }

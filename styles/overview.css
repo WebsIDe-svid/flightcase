@@ -56,9 +56,9 @@
 }
 
 #banner #buttons a {
-    background-color: var(--blue);
+    background-color: var(--orange);
     color: var(--white);
-    border-color: var(--blue);
+    border-color: var(--orange);
     border-radius: 100px;
     box-sizing: border-box;
     padding: .5em 2em .5em 2.5em;
@@ -75,8 +75,8 @@
 
 #banner #buttons #students-button {
     background-color: var(--white);
-    border-color: var(--blue);
-    color: var(--blue);
+    border-color: var(--orange);
+    color: var(--orange);
 }
 
 #banner img {

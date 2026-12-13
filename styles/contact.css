@@ -24,7 +24,7 @@
     font-weight: 500;
     margin-bottom: .5em;
     letter-spacing: 2px;
-    color: var(--red)
+    color: var(--blue)
 }
 
 #information p {
@@ -35,7 +35,7 @@
 
 #information a {
     text-decoration: underline;
-    color: var(--red);
+    color: var(--blue);
     letter-spacing: 1px;
     font-weight: 900;
 }

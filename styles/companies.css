@@ -58,9 +58,9 @@
 }
 
 #banner #banner-button a {
-    background-color: var(--blue);
+    background-color: var(--orange);
     color: var(--white);
-    border-color: var(--blue);
+    border-color: var(--orange);
     border-radius: 100px;
     box-sizing: border-box;
     padding: .5em 2em .5em 2.5em;
@@ -77,8 +77,8 @@
 
 #banner #banner-button #students-button {
     background-color: var(--white);
-    border-color: var(--blue);
-    color: var(--blue);
+    border-color: var(--orange);
+    color: var(--orange);
 }
 
 @keyframes rotate-partners {
@@ -149,8 +149,8 @@
     border-radius: 15px;
     border-style: solid;
     border-width: 2px;
-    color: var(--red);
-    border-color: var(--red);
+    color: var(--blue);
+    border-color: var(--blue);
     box-sizing: border-box;
     padding: 2em;
     width: calc(50% - 8vw);
@@ -217,7 +217,7 @@
 }
 
 .companies-quote {
-    background-color: var(--red);
+    background-color: var(--blue);
     color: white;
     letter-spacing: 2px;
 
@@ -277,8 +277,8 @@
     border-radius: 15px;
     border-style: solid;
     border-width: 2px;
-    color: var(--red);
-    border-color: var(--red);
+    color: var(--blue);
+    border-color: var(--blue);
     box-sizing: border-box;
     padding: 5%;
     margin-bottom: 2.5%;
@@ -360,9 +360,9 @@
 }
 
 #sounds-interesting a {
-    background-color: var(--blue);
+    background-color: var(--orange);
     color: var(--white);
-    border-color: var(--blue);
+    border-color: var(--orange);
     border-radius: 100px;
     box-sizing: border-box;
     padding: .5em 2em .5em 2.5em;

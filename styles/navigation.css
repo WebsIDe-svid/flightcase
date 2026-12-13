@@ -14,7 +14,7 @@ nav {
     height: var(--nav-height);
     width: 100%;
 
-    background-color: var(--red);
+    background-color: var(--blue);
 
     box-sizing: border-box;
     padding: .8vw 2vw .8vw 2vw;
@@ -66,7 +66,7 @@ nav .current-page {
 }
 
 nav .contact-button {
-    background-color: var(--blue);
+    background-color: var(--orange);
     font-weight: bold;
     text-decoration-line: none;
     height: 100%;
@@ -128,7 +128,7 @@ nav #mobile-menu.open {
     flex-direction: column;
     width: 100%;
 
-    background-color: var(--red);
+    background-color: var(--blue);
 
     box-sizing: border-box;
     padding: .8vw 2vw .8vw 5vw;
