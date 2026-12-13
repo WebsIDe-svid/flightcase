@@ -46,7 +46,7 @@
     margin-bottom: 0.5em;
 }
 
-#banner #buttons {
+#banner #banner-button {
     grid-area: buttons;
     margin-bottom: 9em;
 
@@ -57,7 +57,7 @@
     align-items: center;
 }
 
-#banner #buttons a {
+#banner #banner-button a {
     background-color: var(--blue);
     color: var(--white);
     border-color: var(--blue);
@@ -75,7 +75,7 @@
     gap: 0.5em;
 }
 
-#banner #buttons #students-button {
+#banner #banner-button #students-button {
     background-color: var(--white);
     border-color: var(--blue);
     color: var(--blue);
@@ -348,7 +348,7 @@
     padding-bottom: 1.5em;
 }
 
-#sounds-interesting #buttons {
+#sounds-interesting #interested-button {
     grid-area: buttons;
     margin-bottom: 8em;
 
