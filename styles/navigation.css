@@ -17,7 +17,7 @@ nav {
     background-color: var(--blue);
 
     box-sizing: border-box;
-    padding: .8vw 2vw .8vw 2vw;
+    padding: .8vmax 2vmax .8vmax 2vmax;
 
     align-items: center;
     justify-content: end;
