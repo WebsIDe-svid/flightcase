@@ -44,7 +44,7 @@
     margin-bottom: 0.5em;
 }
 
-#banner #banner-button {
+#banner #buttons {
     grid-area: buttons;
     margin-bottom: 9em;
 
@@ -55,7 +55,7 @@
     align-items: center;
 }
 
-#banner #banner-button a {
+#banner #buttons a {
     background-color: var(--blue);
     color: var(--white);
     border-color: var(--blue);
@@ -73,7 +73,7 @@
     gap: 0.5em;
 }
 
-#banner #banner-button #students-button {
+#banner #buttons #students-button {
     background-color: var(--white);
     border-color: var(--blue);
     color: var(--blue);
