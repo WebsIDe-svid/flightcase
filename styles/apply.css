@@ -16,12 +16,13 @@
 #apply-box #apply-card {
     @media (orientation: landscape) and (height > 800px) {
         position: absolute;
-        top: 20vh;
+        top: 28vh;
         left: 50%;
         width: 65%;
         transform: translate(-50%, 0);
 
         border-radius: 15px;
+        box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
     }
 
     @media (orientation: portrait) or (height < 800px) {
@@ -30,7 +31,6 @@
     }
 
     background-color: var(--beige);
-    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
 
     box-sizing: border-box;
     padding: 5%;
@@ -101,7 +101,10 @@
 
 #how-to h2 {
     letter-spacing: 2px;
-    padding-bottom: 1em;
+
+    @media (orientation: landscape) {
+        padding-bottom: 1em;
+    }
 }
 
 #how-to p {
