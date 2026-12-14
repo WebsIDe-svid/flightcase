@@ -37,7 +37,7 @@
 
 #under-construction h2 {
     grid-area: title;
-    color: var(--red);
+    color: var(--blue);
 }
 
 #under-construction p {
@@ -46,5 +46,5 @@
 
 #under-construction a {
     grid-area: instagram;
-    color: var(--red);
+    color: var(--blue);
 }

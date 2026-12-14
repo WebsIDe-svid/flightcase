@@ -14,10 +14,10 @@ nav {
     height: var(--nav-height);
     width: 100%;
 
-    background-color: var(--red);
+    background-color: var(--blue);
 
     box-sizing: border-box;
-    padding: .8vw 2vw .8vw 5vw;
+    padding: .8vmax 2vmax .8vmax 2vmax;
 
     align-items: center;
     justify-content: end;
@@ -26,10 +26,6 @@ nav {
     position: sticky;
     top: 0;
     z-index: 100;
-}
-
-.landingpage-nav {
-    background-color: var(--white);
 }
 
 @media (pointer: fine) {
@@ -54,12 +50,9 @@ nav {
 
 /* Desktop Navigation */
 nav a {
-    max-height: 100%;
-
-    box-sizing: border-box;
-    margin: auto 0 auto 0;
-
+    display: flex;
     align-items: center;
+    max-height: 100%;
 
     letter-spacing: 2px;
     color: var(--white);
@@ -68,19 +61,18 @@ nav a {
 
 nav .current-page {
     letter-spacing: 2px;
-    padding-right: -0.01 em;
+    padding-right: -0.01em;
     border-bottom: 3px solid var(--white);
 }
 
 nav .contact-button {
-    background-color: var(--blue);
+    background-color: var(--orange);
     font-weight: bold;
     text-decoration-line: none;
+    height: 100%;
+    padding: 0 .8em 0 .8em;
 
-    border-radius: 2em;
-    padding: .3em 1.5em .5em 1.5em;
-    letter-spacing: 0.15em;
-    white-space: nowrap;
+    border-radius: 3em;
 }
 
 nav #desktop-logo-link {
@@ -136,7 +128,7 @@ nav #mobile-menu.open {
     flex-direction: column;
     width: 100%;
 
-    background-color: var(--red);
+    background-color: var(--blue);
 
     box-sizing: border-box;
     padding: .8vw 2vw .8vw 5vw;

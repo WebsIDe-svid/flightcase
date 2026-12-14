@@ -56,9 +56,9 @@
 }
 
 #banner #buttons a {
-    background-color: var(--blue);
+    background-color: var(--orange);
     color: var(--white);
-    border-color: var(--blue);
+    border-color: var(--orange);
     border-radius: 100px;
     box-sizing: border-box;
     padding: .5em 2em .5em 2.5em;
@@ -75,8 +75,8 @@
 
 #banner #buttons #students-button {
     background-color: var(--white);
-    border-color: var(--blue);
-    color: var(--blue);
+    border-color: var(--orange);
+    color: var(--orange);
 }
 
 #banner img {
@@ -120,16 +120,18 @@
 }
 
 #introduction-video {
-    position: relative;
-    width: 80%;
-    aspect-ratio: 16/9;
-    margin: 2% 10% 5% 10%;
+    display: flex;
+    width: 100%;
+    padding: 2% 10% 5% 10%;
+    box-sizing: border-box;
+
+    align-items: center;
+    justify-content: center;
 }
 
 #introduction-video #video {
-    position: absolute;
     width: 100%;
-    height: 100%;
+    aspect-ratio: 16/9;
     border: none;
     /* visibility: hidden; */
 }
